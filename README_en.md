@@ -2,7 +2,7 @@
 
 ## Language
 
-[English](README.md) | [中文文档](README_zh.md)
+[English](README_en.md) | [中文文档](README.md)
 
 ## **Introduction**
 
