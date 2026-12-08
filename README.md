@@ -1,5 +1,5 @@
 # traffmonetizer-一键式命令安装
-
+[English](README_en.md) | [中文文档](README.md)
 ## 介绍
 traffmonetizer 是一个允许用户通过分享流量来赚钱的平台。(被动收入)
 
